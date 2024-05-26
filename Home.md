@@ -1,6 +1,6 @@
 ## Build your first stock market app without programming skills.
 
-Did you know that you can build your own simple web-based application even without programming skills? Read my detailed guide and download the code to extract stock target prices, social sentiment, and earnings data, and to define the strength of the trend for your selected stock. 
+Did you know that you can build your own simple web-based application even without programming skills? Read my detailed guide and download the code to extract stock target prices, social sentiment, and earnings data, and to define the strength of the trend for your selected stock. This knowledge will help you understand when is the best time to buy stocks. 
 
 You will be able to build your first app using JavaScript even if you have never coded before. I divided my development process into three stages and wrote three separate articles for each stage. If you don't want to read and learn, you can just [download VSCode](https://code.visualstudio.com/), download my code ([JS and HTML files](https://github.com/SanjiS86/stockMarketApp)), open them with VSCode, and drag the HTML file to an open browser window to get a working stock market app.
 
