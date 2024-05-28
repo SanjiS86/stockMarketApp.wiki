@@ -10,7 +10,7 @@ But if you want to learn and follow step-by-step app creation process, read the 
 
 **[Social sentiment extraction](https://site.financialmodelingprep.com/how-to/How-to-understand-what-people-think-of-your-selected-stock-and-whether-your-stock-will-be-popular)**
 
-[https://site.financialmodelingprep.com/how-to/How-to-extract-company-EPS-estimates-what-they-are-and-why-they-are-important](EPS extraction), putting all parts together, and making our web app look beautiful.
+**EPS extraction](https://site.financialmodelingprep.com/how-to/How-to-extract-company-EPS-estimates-what-they-are-and-why-they-are-important]**, putting all parts together, and making our web app look beautiful.
 
 ## Let me explain how to read the data in more detail.
 
