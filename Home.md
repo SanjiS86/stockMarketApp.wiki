@@ -4,7 +4,7 @@ Did you know that you can build your own simple web-based application even witho
 
 You will be able to build your first app using JavaScript even if you have never coded before. I divided my development process into three stages and wrote three separate articles for each stage. If you don't want to read and learn, you can just [download VSCode](https://code.visualstudio.com/), download my code ([JS and HTML files](https://github.com/SanjiS86/stockMarketApp)), open them with VSCode, and drag the HTML file to an open browser window to get a working stock market app. Please keep in mind that in order to make your app work correctly you need to use API key. Use my referral link to [get Premium Financial modeling Prep endpoints](https://site.financialmodelingprep.com/pricing-plans?couponCode=sanzhi). But you can also use a free version, if you want. Once you register with Financial modeling prep and get your custom key, input it to the Script.js file where it says const apiKey = ""; Input the key inside ""
 
-But if you want to learn and follow step-by-step app creation process, read the below articles. 
+And if you want to learn and follow step-by-step app creation process, read the below articles. 
 
 [Stock target price extraction](https://site.financialmodelingprep.com/how-to/The-easiest-way-to-calculate-stocks-target-price-and-why-the-target-price-is-important). 
 
